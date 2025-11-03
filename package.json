@@ -1,0 +1,14 @@
+{
+  "name": "ci-cd-github-actions",
+  "version": "1.0.0",
+  "description": "Demo project for CI/CD using GitHub Actions",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Running tests...\" && exit 0"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
